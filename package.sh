@@ -13,5 +13,6 @@ if [[ "$architectures" != *" arm64 "* || "$architectures" != *" x86_64 "* ]]; th
 fi
 "$executable" --self-test >&2
 /usr/bin/ditto -c -k --norsrc --noextattr --keepParent "$app" "$archive"
+/usr/bin/zip -q -X "$archive" AGENTS.md
 /usr/bin/unzip -tq "$archive" >&2
 printf '%s\n' "$archive"

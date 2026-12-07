@@ -27,7 +27,7 @@ Open the generated app at `.build/Mail Translate.app`, then follow the first-lau
 ./package.sh
 ```
 
-This builds both CPU architectures, checks the app signature, runs the built-in tests, and writes `.build/Mail-Translate-macOS.zip`.
+This builds both CPU architectures, checks the app signature, runs the built-in tests, and writes `.build/Mail-Translate-macOS.zip` with the app and these instructions.
 
 For changes to Mail integration, use synthetic message fixtures. Run the built-in tests after building. To exercise the reader with a sample message and without opening a mailbox, run:
 
